@@ -1,0 +1,11 @@
+{
+  "name": "الذكاء الاصطناعي السوري",
+  "short_name": "SYRIAN AI",
+  "description": "مساعدك الذكي بالعربية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10111b",
+  "theme_color": "#10111b",
+  "lang": "ar",
+  "dir": "rtl"
+}
